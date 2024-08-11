@@ -1,5 +1,3 @@
-# Proyecto ABCall - Grupo7
-
 ## Backlog de Arquitectura
 - **HU01:** Como empresa mediana, cuando otra empresa recupere la información de las PQRs y por un error salgan las de mis clientes, dado que el sistema opera normalmente, quiero que se detecte el error para asegurar la confidencialidad de mi información. Esto debe suceder en menos de 1 segundo.
 
