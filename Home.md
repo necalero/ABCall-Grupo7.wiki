@@ -20,9 +20,10 @@
 
 - **HU09:** Como gestor del callcenter, cuando reciba una interacción con un usuario dado que el sistema está operando normalmente quiero obtener un indicador de importancia entre 1-10 para identificar clientes muy importantes para el cliente y que deban ser tratados con mayor cuidado. Esto debe suceder el 100% de las interacciones.
 
-- **HU10:** 
+- **HU10:** Como cliente de los servicios de ABCall, cuando un usuario haga una llamada dado que el sistema está operando normalmente quiero almacenar el audio completo de la interacción por 10 años para posteriormente analizarla y detectar fallas en el servicio. Esto debe suceder en el 100% de las llamadas.
 
-- **HU11:** 
+
+- **HU11:** Como director de ABCall cuando necesite actualizar la información de los productos y servicios de un cliente dado que el sistema está operando normalmente quiero tener un mecanismo de integración basado en APIs tipo REST y GraphQL para tener información actualizada continuamente. Esto debe ocurrir con el 100% de los clientes.
 
 - **HU12:** 
 
