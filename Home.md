@@ -12,11 +12,13 @@
 
 - **HU06:** Como cliente de ABCall, cuando acceda a la sección de facturación en la aplicación móvil o web, dado que el sistema está operando normalmente, quiero que se muestre el detalle de la facturación, incluyendo el saldo pendiente y los cargos realizados, para conocer rápidamente mi estado de cuenta y tomar decisiones sobre mis pagos. Esto debe suceder en menos de 2 segundos desde que realizo la solicitud.
 
-- **HU07:** 
+- **HU07:** Como gestor del call center ABCall, cuando reciba una interacción por llamada, correo o chat dado que el sistema está operando normalmente quiero recibir posibles soluciones a los PQRs por parte del servicio de inteligencia artificial para ofrecer un servicio más completo a los usuarios. Esto debe suceder en el 100% de los casos cuando el cliente haga uso del servicio “Empresario plus”.
 
-- **HU08:** 
 
-- **HU09:** 
+- **HU08:** Como cliente de los servicios de ABCall, cuando acceda a la aplicación web dado que el sistema está operando normalmente quiero poder configurar textos de saludo y cierre predeterminados para que los usuarios tengan un trato personalizado por parte de los gestores. Esto debe ocurrir en el 100% de las llamadas. 
+
+
+- **HU09:** Como gestor del callcenter, cuando reciba una interacción con un usuario dado que el sistema está operando normalmente quiero obtener un indicador de importancia entre 1-10 para identificar clientes muy importantes para el cliente y que deban ser tratados con mayor cuidado. Esto debe suceder el 100% de las interacciones.
 
 - **HU10:** 
 
