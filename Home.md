@@ -25,5 +25,4 @@
 
 - **HU11:** Como director de ABCall cuando necesite actualizar la información de los productos y servicios de un cliente dado que el sistema está operando normalmente quiero tener un mecanismo de integración basado en APIs tipo REST y GraphQL para tener información actualizada continuamente. Esto debe ocurrir con el 100% de los clientes.
 
-- **HU12:** 
 
