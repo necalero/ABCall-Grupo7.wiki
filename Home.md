@@ -13,5 +13,5 @@
 
 | Descripción | Link |
 |-------------------|----------------------|
-| Backlog de Arquitectura   | Semana 1 |
+| Backlog de Arquitectura   | [Semana 1 ](https://github.com/necalero/ABCall-Grupo7.wiki.git)|
 | Backlog    | Semana 2 |
