@@ -13,5 +13,5 @@
 
 | Descripción | Link |
 |-------------------|----------------------|
-| Backlog    | Semana 1 |
+| Backlog de Arquitectura   | Semana 1 |
 | Backlog    | Semana 2 |
