@@ -1,5 +1,5 @@
 # Proyecto ABCall ‐ Grupo7
-## MISW4202-SEMANA 2
+## MISW4202-SEMANA 1
 - **HU01:** Como empresa mediana, cuando otra empresa recupere la información de las PQRs y por un error salgan las de mis clientes, dado que el sistema opera normalmente, quiero que se detecte el error para asegurar la confidencialidad de mi información. Esto debe suceder en menos de 1 segundo.
 
 - **HU02:** Como empresa mediana, cuando un asesor intente adulterar los datos de las PQRs de mis clientes, dado que el sistema opera normalmente, quiero que se detecte el error para asegurar la integridad de la información. Esto debe suceder el 100% de las veces.
