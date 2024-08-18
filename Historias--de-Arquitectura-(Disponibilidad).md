@@ -3,7 +3,7 @@
 En esta sección se recopilan las Historias de Arquitectura relacionadas con el atributo de calidad **disponibilidad**. Cada historia está diseñada para abordar diferentes aspectos de la disponibilidad en el sistema.
 
 | Código | Descripción |
-|-------------------|----------------------|----------------------|
+|-------------------|----------------------|
 | HU01  |  |
 | HU02  |  |
 | HU03  | Como cliente, cuando no pueda acceder al servicio 7x24x365, dado que el sistema opera normalmente, quiero que se detecte la falla para asegurar el correcto funcionamiento del servicio en situaciones de emergencia. Esto debe suceder en menos de 5 segundos. |
