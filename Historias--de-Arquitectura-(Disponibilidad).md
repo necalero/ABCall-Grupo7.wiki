@@ -4,7 +4,7 @@ En esta sección se recopilan las Historias de Arquitectura relacionadas con el 
 
 | Código | Descripción |
 |-------------------|----------------------|
-| HU01  |  |
+| HU01  | Como gestor del call center de ABCall, quiero que el sistema sea capaz de manejar 100 llamadas entrantes en condiciones normales y hasta 500 llamadas entrantes por minuto durante picos de demanda, para asegurar que todos los clientes puedan recibir soporte y atención sin experimentar tiempos de espera excesivos o caídas en el servicio.  |
 | HU02  |  |
 | HU03  | Como cliente, cuando no pueda acceder al servicio 7x24x365, dado que el sistema opera normalmente, quiero que se detecte la falla para asegurar el correcto funcionamiento del servicio en situaciones de emergencia. Esto debe suceder en menos de 5 segundos. |
 | HU04  | Como gestor del call center de ABCall, cuando un usuario inicie una llamada y suministre su número de identificación, dado que el sistema está operando normalmente, quiero que se muestre una vista 360 del usuario, incluyendo todos los productos y servicios contratados, historial de llamadas, incidentes abiertos, comentarios en redes sociales, y un indicador de importancia del cliente para poder brindar una atención personalizada y priorizar a clientes importantes. Esto debe suceder en menos de 1.5 segundos desde que se ingresa al sistema el número de identificación del usuario. |
