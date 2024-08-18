@@ -1,5 +1,5 @@
 # Proyecto ABCall ‐ Grupo7
-## Backlog de Arquitectura 
+## Integrantes 
 
 
 | Apellidos | Nombres  | Email Uniandes          | Usuario GitHub |
