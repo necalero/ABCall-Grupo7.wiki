@@ -21,3 +21,4 @@ En esta sección se recopilan las Historias de Arquitectura relacionadas con el 
 ---
 
 Estas historias de arquitectura ayudan a definir y garantizar la **disponibilidad** del sistema en diversas situaciones y escenarios.
+[Back](https://github.com/necalero/ABCall-Grupo7/wiki)
