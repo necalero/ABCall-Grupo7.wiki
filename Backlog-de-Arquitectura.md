@@ -19,6 +19,6 @@
 ---
 
 Estas historias de arquitectura ayudan a definir y garantizar diversas situaciones y escenarios.
-[Back](https://github.com/necalero/ABCall-Grupo7/wiki)
+[Home](https://github.com/necalero/ABCall-Grupo7/wiki)
 
 
