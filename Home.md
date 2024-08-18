@@ -9,7 +9,7 @@
 | Calero    |Nicolas    | je.herrerap@uniandes.edu.co |necalero       |
 | Duarte Quintero  | Víctor Alfonso| v.duarteq@uniandes.edu.co| Victora-miso| 
 
-## Avance Semanal
+## Sprint
 
 | Descripción | Link |
 |-------------------|----------------------|
