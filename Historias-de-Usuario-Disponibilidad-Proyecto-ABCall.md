@@ -8,7 +8,7 @@ En esta sección se recopilan las Historias de Usuario relacionadas con el atrib
 | HU02   |  |   |  |
 | HU03  |   |  Como cliente, cuando no pueda acceder al servicio 7x24x365, dado que el sistema opera normalmente, quiero que se detecte la falla para asegurar el correcto funcionamiento del servicio en situaciones de emergencia. Esto debe suceder en menos de 5 segundos. || 
 | HU04  |  |  Como gestor del call center de ABCall, cuando un usuario inicie una llamada y suministre su número de identificación, dado que el sistema está operando normalmente, quiero que se muestre una vista 360 del usuario, incluyendo todos los productos y servicios contratados, historial de llamadas, incidentes abiertos, comentarios en redes sociales, y un indicador de importancia del cliente para poder brindar una atención personalizada y priorizar a clientes importantes. Esto debe suceder en menos de 1.5 segundos desde que se ingresa al sistema el número de identificación del usuario. |  |
-| HU05 | Crear un género  |  Como usuario de la aplicación quiero crear generos que categorizan las películas, para encontrar mas diversidad de películas según su genero.  |  | 
+| HU05 |   |  Como usuario cliente de ABCall, cuando solicite un informe consolidado o filtrado, dado que estoy utilizando la app móvil, quiero que el sistema genere y envíe el reporte a través del medio seleccionado (correo electrónico, descarga directa, etc.) para recibir la información solicitada de manera rápida y eficiente. Esto debe suceder en menos de 2 segundos desde que se realiza la solicitud.  |  | 
 | HU06   | Crear una reseña para una película  |  Como usuario de la aplicación quiero ingresar una reseña a una película, para poder servir a otros usuarios recomendando o no la película. | | 
 
 
