@@ -1,6 +1,6 @@
 # MISW4202-SEMANA 2
 
-En esta sección se recopilan las Historias de Usuario relacionadas con el atributo de calidad **disponibilidad**. Cada historia está diseñada para abordar diferentes aspectos de la disponibilidad en el sistema.
+En esta sección se recopilan las Historias de Arquitectura relacionadas con el atributo de calidad **disponibilidad**. Cada historia está diseñada para abordar diferentes aspectos de la disponibilidad en el sistema.
 
 | Código | Nombre | Descripción | Responsable |
 |-------------------|----------------------|----------------------|----------------------|
@@ -14,4 +14,4 @@ En esta sección se recopilan las Historias de Usuario relacionadas con el atrib
 
 ---
 
-Estas historias de usuario ayudan a definir y garantizar la **disponibilidad** del sistema en diversas situaciones y escenarios.
+Estas historias de arquitectura ayudan a definir y garantizar la **disponibilidad** del sistema en diversas situaciones y escenarios.
