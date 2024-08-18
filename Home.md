@@ -13,5 +13,5 @@
 
 | Descripción | Link |
 |-------------------|----------------------|
-| Backlog de Arquitectura   | [Semana 1 ](https://github.com/necalero/ABCall-Grupo7/wiki/Backlog-de-Arquitectura#proyecto-abcall--grupo7)|
+| Backlog de Arquitectura   | [Semana 1 ](https://github.com/necalero/ABCall-Grupo7/wiki/Backlog-de-Arquitectura)|
 | Backlog    | [Semana 2](https://github.com/necalero/ABCall-Grupo7/wiki/HU-Disponibilidad) |
