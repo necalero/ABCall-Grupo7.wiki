@@ -14,7 +14,7 @@ En esta sección se recopilan las Historias de Arquitectura relacionadas con el 
 | HU08  | Tableros e informes | Como cliente de ABCall, quiero que el sistema sea capaz de procesar hasta 50 reportes por minuto en condiciones normales y hasta 100 reportes por minuto durante periodos de alta demanda de 30 minutos, para asegurar que recibo los informes necesario de manera oportuna incluso durante picos de demanda.|
 | HU09  | Integración  | Como cliente ABCall, quiero que la información del portafolio de productos y servicios, así como la información de los usuarios, esté actualizada en tiempo real, para segurar que la atención a los usuarios sea precisa y basada en datos actualizados.|
 | HU10  |  ||
-| HU11  |  | Como director de ABCall cuando necesite actualizar la información de los productos y servicios de un cliente dado que el sistema está operando normalmente quiero tener un mecanismo de integración basado en APIs tipo REST y GraphQL para tener información actualizada continuamente. Esto debe ocurrir con el 100% de los clientes.|
+| HU11  | Funcionalidades de la Aplicación | Como director de ABCall cuando necesite actualizar la información de los productos y servicios de un cliente dado que el sistema está operando normalmente quiero tener un mecanismo de integración basado en APIs tipo REST y GraphQL para tener información actualizada continuamente. Esto debe ocurrir con el 100% de los clientes.|
 | HU12  |  ||
 
 
