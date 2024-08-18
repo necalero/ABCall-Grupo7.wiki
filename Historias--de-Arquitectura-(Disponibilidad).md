@@ -3,7 +3,7 @@
 En esta sección se recopilan las Historias de Arquitectura relacionadas con el atributo de calidad **disponibilidad**. Cada historia está diseñada para abordar diferentes aspectos de la disponibilidad en el sistema.
 
 | Código |Nombre | Descripción |
-|-------------------|----------------------|
+|-------------------|----------------------|---------------------|
 | HU01  | Almacenamiento de Información |Como gestor del call center de ABCall, quiero que el sistema sea capaz de manejar 100 llamadas entrantes en condiciones normales y hasta 500 llamadas entrantes por minuto durante picos de demanda, para asegurar que todos los clientes puedan recibir soporte y atención sin experimentar tiempos de espera excesivos o caídas en el servicio.  |
 | HU02  | Almacenamiento de Información |Como gestor de call center de ABCall, quiero que el canal de recepción de PQRs basado en correos electrónicos sea procesado de manera automática en menos de 0.5 segundos, para reducir los costos asociandos al servicio y minimizar  la necesidad de intervención humana, asegurando que los PQRs sean gestionados de manera eficiente y rápida. |
 | HU03  | Disponibilidad de la solución |Como cliente, cuando no pueda acceder al servicio 7x24x365, dado que el sistema opera normalmente, quiero que se detecte la falla para asegurar el correcto funcionamiento del servicio en situaciones de emergencia. Esto debe suceder en menos de 5 segundos. |
