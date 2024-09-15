@@ -7,7 +7,7 @@ En esta sección se recopilan las Historias de Arquitectura relacionadas con el 
 | HU01  | Detección y bloqueo de suplantación de identidad | Como un cliente, cuando intento acceder a mi cuenta en el portal de clientes, dado que el sistema esté funcionando correctamente, quiero que el sistema detecte y bloquee intentos de suplantación de identidad o accesos desde ubicaciones no reconocidas, para proteger mis datos personales. Esto debe suceder el 100% de las veces.|
 | HU02  | Registro de Solicitud de Cancelación | Como un cliente, cuando realizo una solicitud de cancelación de mi contrato, dado que el sistema opera correctamente, quiero que quede constancia de la fecha y hora en la que realicé mi solicitud, para evitar que la empresa niegue haber recibido mi solicitud. Esto debe suceder el 100% de las veces. |
 | HU03  | Registro de actividades del agente | Como un supervisor del call center cuando un agente resuelve una solicitud de soporte, dado que el sistema registra todas las actividades, quiero que cada acción realizada por los agentes quede registrada con detalles como fecha, hora y usuario, para evistar que los agentes nieguen haber realizado determinadas acciones. Esto debe sceder el 100% de las veces. |
-| HU04  | |  |
+| HU04  | Registro de llamadas telefónicas | Como cliente, cuando un agente tenga una interacción por medio de llamada con uno de mis usuarios, dado que el sistema opera correctamente, quiero que todas las llamadas sean grabadas y almacenadas para tener registro de la interacción y que no haya negación por parte de los usuarios o los agentes. Esto debe suceder el 100% de las veces |
 | HU05  | |  |
 | HU06  | |  |
 | HU07  | |  |
