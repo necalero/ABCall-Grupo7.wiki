@@ -7,11 +7,11 @@ En esta sección se recopilan las Historias de Arquitectura relacionadas con el 
 | HU01  | Detección y bloqueo de suplantación de identidad | Como un cliente, cuando intento acceder a mi cuenta en el portal de clientes, dado que el sistema esté funcionando correctamente, quiero que el sistema detecte y bloquee intentos de suplantación de identidad o accesos desde ubicaciones no reconocidas, para proteger mis datos personales. Esto debe suceder el 100% de las veces.|
 | HU02  | Registro de Solicitud de Cancelación | Como un cliente, cuando realizo una solicitud de cancelación de mi contrato, dado que el sistema opera correctamente, quiero que quede constancia de la fecha y hora en la que realicé mi solicitud, para evitar que la empresa niegue haber recibido mi solicitud. Esto debe suceder el 100% de las veces. |
 | HU03  | Registro de actividades del agente | Como un supervisor del call center cuando un agente resuelve una solicitud de soporte, dado que el sistema registra todas las actividades, quiero que cada acción realizada por los agentes quede registrada con detalles como fecha, hora y usuario, para evistar que los agentes nieguen haber realizado determinadas acciones. Esto debe sceder el 100% de las veces. |
-| HU04  | Funcionalidades App Móvil|  |
-| HU05  | Tableros e Informes|  |
-| HU06  | Facturación   | |
-| HU07  | Procesar reportes en operación normal|  |
-| HU08  | Procesar reportes en operación de alta demanda| |
+| HU04  | |  |
+| HU05  | |  |
+| HU06  | |  |
+| HU07  | |  |
+| HU08  | |  |
 | HU09  | Gestión de PQRs Segura  |Como gestor de call center de ABCall, cuando se reciba un PQR por correo electrónico dado que el sistema opera normalmente, quiero que estos PQRs se procesen de manera segura mediante mecanismos de validación y encriptación, para evitar alteraciones en el contenido o suplantaciones. Esto debe suceder en menos de 0.5 segundos. |
 | HU10  | Tasa de incidentes de Seguridad | Como director de ABCall, cuando se registren incidentes de seguridad con el servicio dado que el sistema opera normalmente, quiero que la tasa de incidentes por vulneraciones de seguridad se mantenga por debajo del 2% para garantizar la confianza de los clientes en la seguridad de nuestros servicios. Esto debe ocurrir el 100% de las veces.|
 | HU11  | Seguridad en reportes bajo alta demanda | Como cliente de ABCall, cuando solicite varios reportes dado que el sistema opera en alta demanda, quiero que se asegure la integridad de los reportes procesados bajo estas condiciones para evitar alteraciones o accesos no autorizados durante los picos de carga. Esto debe suceder durante 30 minutos.|
