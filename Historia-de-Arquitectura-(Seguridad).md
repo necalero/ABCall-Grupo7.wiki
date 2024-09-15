@@ -1,24 +1,24 @@
 # MISW4202-SEMANA 6
 
-En esta sección se recopilan las Historias de Arquitectura relacionadas con el atributo de calidad **disponibilidad**. Cada historia está diseñada para abordar diferentes aspectos de la disponibilidad en el sistema.
+En esta sección se recopilan las Historias de Arquitectura relacionadas con el atributo de calidad **seguridad**. Cada historia está diseñada para abordar diferentes aspectos de la seguridad en el sistema.
 
 | Código |Nombre | Descripción |
 |-------------------|----------------------|---------------------|
-| HU01  | Manejo de llamadas |Como gestor del call center de ABCall, cuando se reciban llamadas de los usuarios dado que el sistema opera normalmente quiero que se puedan manejar 100 llamadas entrantes para asegurar que todos los clientes puedan recibir soporte y atención sin experimentar tiempos de espera excesivos o caídas en el servicio. Esto debe suceder el 100% de las veces. |
-| HU02  | Gestión de PQRs |Como gestor de call center de ABCall, cuando se reciba un PQR por correo electrónico dado que el sistema opera normalmente quiero que estos PQRs se procesen de manera automática para reducir los costos asociandos al servicio y minimizar  la necesidad de intervención humana. Esto debe suceder en menos de 0.5 segundos |
-| HU03  | Disponibilidad de la solución |Como cliente, cuando no pueda acceder al servicio 7x24x365, dado que el sistema opera normalmente, quiero que se detecte la falla para asegurar el correcto funcionamiento del servicio en situaciones de emergencia. Esto debe suceder en menos de 5 segundos. |
-| HU04  | Funcionalidades App Móvil| Como gestor del call center de ABCall, cuando un usuario inicie una llamada y suministre su número de identificación, dado que el sistema está operando normalmente, quiero que se muestre una vista 360 del usuario, incluyendo todos los productos y servicios contratados, historial de llamadas, incidentes abiertos, comentarios en redes sociales, y un indicador de importancia del cliente para poder brindar una atención personalizada y priorizar a clientes importantes. Esto debe suceder en menos de 1.5 segundos desde que se ingresa al sistema el número de identificación del usuario. |
-| HU05 | Tableros e Informes| Como usuario cliente de ABCall, cuando solicite un informe consolidado o filtrado, dado que estoy utilizando la app móvil, quiero que el sistema genere y envíe el reporte a través del medio seleccionado (correo electrónico, descarga directa, etc.) para recibir la información solicitada de manera rápida y eficiente. Esto debe suceder en menos de 2 segundos desde que se realiza la solicitud.  |
-| HU06 | Facturación   |Como cliente de ABCall, cuando acceda a la sección de facturación en la aplicación móvil o web, dado que el sistema está operando normalmente, quiero que se muestre el detalle de la facturación, incluyendo el saldo pendiente y los cargos realizados, para conocer rápidamente mi estado de cuenta y tomar decisiones sobre mis pagos. Esto debe suceder en menos de 2 segundos desde que realizo la solicitud. |
-| HU07  | Procesar reportes en operación normal| Como cliente de ABCall, cuando solicite varios reportes dado que el sistema opera normalmente quiero que el sistema pueda procesar hasta 50 reportes por minuto para obtener rapidamente los reportes solicitados. Esto debe ocurrir el 100% de las veces |
-| HU08  | Procesar reportes en operación de alta demanda| Como cliente de ABCall, cuando solicite varios reportes dado que el sistema opera en alta demanda quiero que el sistema pueda procesar hasta 100 reportes por minuto para obtener todos los reportes sin demoras del sistema. Esto debe ocurrir durante 30 minutos|
-| HU09  | Tasa de inconformidades  | Como director de ABCall, cuando se registren incidentes con el servicio brindado dado que el sistema opera normalmente quiero que el sistema mantenga la tasa de inconformidades de los clientes por debajo del 2% de los incidentes registrados para asegurar que el servicio sea confiable y la disponibilidad de la atención al cliente se mantenga alta. Esto debe ocurrir el 100% de las veces|
-| HU10  | Almacenamiento de Información | Como director de ABCall, cuando se refleje un crecimiento de clientes dado que el sistema haya tenido un crecimiento del 15% anual quiero que la base de datos de clientes se mantenga accesible para asegurar que el servicio se mantenga disponible y eficiente a medida que aumenta el número de usuarios. Esto debe suceder durante los próximos 5 años|
-| HU11  | Funcionalidades de la Aplicación | Como director de ABCall cuando necesite actualizar la información de los productos y servicios de un cliente dado que el sistema está operando normalmente quiero tener un mecanismo de integración basado en APIs tipo REST y GraphQL para tener información actualizada continuamente. Esto debe ocurrir con el 100% de los clientes.|
-| HU12  | Nuevas lineas de negocio | Como director de ABCall, cuando se requiera crear nuevas lineas de negocio relacionadas con inteligencia artificial generativa dado que el sistema opera normalmente quiero que el sistema pueda integrar estas nuevas líneas de negocio cada 6 meses, para asegurar que podamos ofrecer nuevos servicios y mantener la disponibilidad continua de nuestras ofertas. Esto debe ocurrir para el 100% de las nuevas líneas de negocio|
+| HU01  | Manejo de llamadas | |
+| HU02  | Gestión de PQRs ||
+| HU03  | Disponibilidad de la solución | |
+| HU04  | Funcionalidades App Móvil|  |
+| HU05  | Tableros e Informes|  |
+| HU06  | Facturación   | |
+| HU07  | Procesar reportes en operación normal|  |
+| HU08  | Procesar reportes en operación de alta demanda| |
+| HU09  | Tasa de inconformidades  | |
+| HU10  | Almacenamiento de Información | |
+| HU11  | Funcionalidades de la Aplicación | |
+| HU12  | Nuevas lineas de negocio | |
 
 
 ---
 
-Estas historias de arquitectura ayudan a definir y garantizar la **disponibilidad** del sistema en diversas situaciones y escenarios.
+Estas historias de arquitectura ayudan a definir y garantizar la **seguridad** del sistema en diversas situaciones y escenarios.
 [Home](https://github.com/necalero/ABCall-Grupo7/wiki)
