@@ -15,7 +15,7 @@
 |-------------------|----------------------|
 | Backlog de Arquitectura   | [Semana 1 ](https://github.com/necalero/ABCall-Grupo7/wiki/Backlog-de-Arquitectura)|
 | Historias de Arquitectura (Disponibilidad)    | [Semana 2](https://github.com/necalero/ABCall-Grupo7/wiki/Historias--de-Arquitectura-(Disponibilidad))|
-| Historias de Arquitectura (Seguridad)    | [Semana 6](https://github.com/necalero/ABCall-Grupo7/wiki/Historia-de-Arquitectura-(Seguridad)|
+| Historias de Arquitectura (Seguridad)    | [Semana 6](https://github.com/necalero/ABCall-Grupo7/wiki/Historia-de-Arquitectura-(Seguridad))|
 
 ---
 
