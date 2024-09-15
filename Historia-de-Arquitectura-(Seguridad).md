@@ -8,7 +8,7 @@ En esta sección se recopilan las Historias de Arquitectura relacionadas con el 
 | HU02  | Registro de Solicitud de Cancelación | Como un cliente, cuando realizo una solicitud de cancelación de mi contrato, dado que el sistema opera correctamente, quiero que quede constancia de la fecha y hora en la que realicé mi solicitud, para evitar que la empresa niegue haber recibido mi solicitud. Esto debe suceder el 100% de las veces. |
 | HU03  | Registro de actividades del agente | Como un supervisor del call center cuando un agente resuelve una solicitud de soporte, dado que el sistema registra todas las actividades, quiero que cada acción realizada por los agentes quede registrada con detalles como fecha, hora y usuario, para evistar que los agentes nieguen haber realizado determinadas acciones. Esto debe sceder el 100% de las veces. |
 | HU04  | Registro de llamadas telefónicas | Como cliente, cuando un agente tenga una interacción por medio de llamada con uno de mis usuarios, dado que el sistema opera correctamente, quiero que todas las llamadas sean grabadas y almacenadas para tener registro de la interacción y que no haya negación por parte de los usuarios o los agentes. Esto debe suceder el 100% de las veces |
-| HU05  | |  |
+| HU05  | Confidencialidad de información del cliente | Como cliente, cuando envíe información a ABCall acerca de mis productos o usuarios, dado que el sistema opera normalmente, quiero que solo las personas autorizadas puedan ver esta información para mantener la confidencialidad de la información dada. Esto debe suceder el 100% de las veces. |
 | HU06  | |  |
 | HU07  | |  |
 | HU08  | |  |
